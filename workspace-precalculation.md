@@ -9,4 +9,6 @@ As of sortingview >= 0.6.12 it is possible to precalculate the extract snippets 
 workspace.precalculate()
 ```
 
-Right now this only does the extract snippets set. In the future we could add additional precalculations in such as autocorrelograms or average waveforms.
+If you build this step into the workspace creation pipeline, users don't need to wait in the figurl GUI for this time-consuming step to complete.
+
+Note: Right now this only does the extract snippets step. In the future we could add additional precalculations in such as autocorrelograms or average waveforms.
