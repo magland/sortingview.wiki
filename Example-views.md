@@ -8,4 +8,4 @@
 
 [Tetrode example 2](https://www.figurl.org/fig?channel=franklab2&figureObject=da2cf0f609b285456b7e1110d23c5b4af58ae138&label=despereaux20191125_.nwb_02_r1_8)
 
-[32-channel probe example](https://figurl.vercel.app/fig?channel=franklab2&figureObject=51785547fcde20ccb5ab753a43a8fed3f8fabfe7)
+[32-channel probe example](https://www.figurl.org/fig?channel=franklab2&figureObject=51785547fcde20ccb5ab753a43a8fed3f8fabfe7)
