@@ -1,8 +1,8 @@
 # SeriesView example
 
-Here is the first example of a SeriesView figure. This is a multi-panel timeseries view with four event amplitude panels, from four different units of a [tetrode dataset](https://www.figurl.org/fig?channel=franklab2&figureObject=b8272e7f30c2cf325ed9d3257cea10fac1e0998d&label=despereaux20191125_.nwb_02_r1_13).
+Here is the first example of a SeriesView figure. This is a multi-panel timeseries view with two event amplitude panels, from two different units of a [tetrode dataset](https://www.figurl.org/fig?channel=franklab2&figureObject=b8272e7f30c2cf325ed9d3257cea10fac1e0998d&label=despereaux20191125_.nwb_02_r1_13).
 
-https://figurl.org/fig?channel=flatiron1&figureObject=c4e9e9dd8804134ab834199556b11c6687ec5cda&label=test%20seriesview
+https://www.figurl.org/fig?channel=flatiron1&figureObject=9ec52cffbb24ffe3e464167990ba66502fd8a57d&label=test%20seriesview
 
 Here is the code that was used to generate it (this is WIP, a preliminary script just meant to show how it might work):
 
@@ -34,7 +34,8 @@ def main():
     from sortingview.helpers import prepare_snippets_h5
     from sortingview.backend.extensions.spikeamplitudes import task_fetch_spike_amplitudes
     MPV = sev.MultiPanelView()
-    for unit_id in [13, 18, 19, 24]:
+    for unit_id in [18, 19]:
+    # for unit_id in [13]:
         job = task_fetch_spike_amplitudes(
             recording_object=R.object(),
             sorting_object=S.object(),
@@ -44,11 +45,14 @@ def main():
         x = _deserialize(job.wait().return_value)
         timepoints = x['timepoints']
         amplitudes = x['amplitudes']
-        ts: sev.Timeseries = sev.Timeseries.from_numpy(
-            channel_names=['Amplitude'],
+        ts = sev.SVSeries.from_numpy(
+            type='discrete',
+            sampling_frequency=None,
+            start_time=0,
+            end_time=R.get_num_frames() / R.get_sampling_frequency(),
+            segment_duration=10 * 60,
             timestamps=timepoints / R.get_sampling_frequency(),
-            values=np.reshape(amplitudes, (len(amplitudes), 1)),
-            type='discrete'
+            values=amplitudes
         )
         MPV.add_event_amplitudes_panel(ts, label=f'Unit {unit_id}')
     F = MPV.figurl()
