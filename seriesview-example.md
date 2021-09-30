@@ -1,6 +1,6 @@
 # SeriesView example
 
-Here is the first example of a SeriesView figure. This is a multi-panel timeseries view with two event amplitude panels, from two different units of a [tetrode dataset](https://www.figurl.org/fig?channel=franklab2&figureObject=b8272e7f30c2cf325ed9d3257cea10fac1e0998d&label=despereaux20191125_.nwb_02_r1_13).
+Here is the first example of a SeriesView figure. This is a multi-panel timeseries view with two event amplitude panels, from two different units of a tetrode dataset: https://www.figurl.org/fig?channel=franklab2&figureObject=b8272e7f30c2cf325ed9d3257cea10fac1e0998d&label=despereaux20191125_.nwb_02_r1_13
 
 https://www.figurl.org/fig?channel=flatiron1&figureObject=9ec52cffbb24ffe3e464167990ba66502fd8a57d&label=test%20seriesview
 
