@@ -1,11 +1,11 @@
 ## Examples from SpikeForest
 
-[synth_magland_noise10_K10_C4/001_synth](https://figurl.org/fig?channel=spikeforest&figureObject=3ffd632a288c378a2dee8d525138671333425d47&label=synth_magland_noise10_K10_C4/001_synth)
+[synth_magland_noise10_K10_C4/001_synth](https://figurl.org/f?v=gs://figurl/sortingview-gui-1&d=9150b17b93e6bc922235bf94178a406eb5d69704&channel=spikeforest&label=synth_magland_noise10_K10_C4/001_synth)
 
 ## Examples from Loren Frank's lab
 
-[Tetrode example 1](https://www.figurl.org/fig?channel=franklab2&figureObject=b8272e7f30c2cf325ed9d3257cea10fac1e0998d&label=despereaux20191125_.nwb_02_r1_13)
+[Tetrode example 1](https://figurl.org/f?v=gs://figurl/sortingview-gui-1&d=91765605c62444029b5892424bf0098de7d402fb&channel=franklab2&label=Tetrode%20example%201)
 
-[Tetrode example 2](https://www.figurl.org/fig?channel=franklab2&figureObject=da2cf0f609b285456b7e1110d23c5b4af58ae138&label=despereaux20191125_.nwb_02_r1_8)
+[Tetrode example 2](https://figurl.org/f?v=gs://figurl/sortingview-gui-1&d=458ad0027d4f936a21c9a78045b43265916190e2&channel=franklab2&label=Tetrode%20example%202)
 
-[32-channel probe example](https://www.figurl.org/fig?channel=franklab2&figureObject=51785547fcde20ccb5ab753a43a8fed3f8fabfe7)
+[32-channel probe example](https://figurl.org/f?v=gs://figurl/sortingview-gui-1&d=767c0bee71f1cfd66e895fe260237496313be78e&channel=franklab2&label=32-channel%20probe%20example)
