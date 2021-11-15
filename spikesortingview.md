@@ -2,8 +2,6 @@ To use the new spikesortingview GUI, use one of the following two methods.
 
 ## First method
 
-Load a sortingview workspace and then:
-
 ```python
 W = # workspace
 recording_id = # recording id within the workspace
