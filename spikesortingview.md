@@ -17,3 +17,7 @@ print(url)
 ## Second method (more control)
 
 See: https://github.com/magland/sortingview/blob/main/examples/spikesortingview_example.py
+
+## Live example
+
+[Tetrode example 1 - spikesortingview](https://www.figurl.org/f?v=gs://figurl/spikesortingview-1&d=79f878acca63c2527d2e5d99189852047b5af2c2&channel=flatiron1&label=despereaux20191125_.nwb_02_r1_13_franklab_default_hippocampus)
