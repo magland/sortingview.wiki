@@ -4,6 +4,9 @@
 
 ## Examples from Loren Frank's lab
 
+
+[Tetrode example 1 - spikesortingview](https://www.figurl.org/f?v=gs://figurl/spikesortingview-1&d=79f878acca63c2527d2e5d99189852047b5af2c2&channel=flatiron1&label=despereaux20191125_.nwb_02_r1_13_franklab_default_hippocampus)
+
 [Tetrode example 1](https://figurl.org/f?v=gs://figurl/sortingview-gui-1&d=91765605c62444029b5892424bf0098de7d402fb&channel=franklab2&label=Tetrode%20example%201)
 
 [Tetrode example 2](https://figurl.org/f?v=gs://figurl/sortingview-gui-1&d=458ad0027d4f936a21c9a78045b43265916190e2&channel=franklab2&label=Tetrode%20example%202)
